@@ -1,0 +1,6 @@
+{
+ "seed": 187, "height_m": 1000, "speed_mps": 33.33333, "frame_times_s": [0,0.5,1,1.5,2],
+ "visible": {"nx":1456,"ny":1088,"pitch_um":3.45,"lens_mm":6,"f_number":2.8,"yaw_deg":20,"down_deg":10,"exposure_us":350,"throughput":0.70,"rgb_nm":[630,525,470],"rgb_Wm2":[92,110,93],"rgb_QE":[0.4374,0.5673,0.4647],"read_e":4.93,"well_e":10300,"psf_sigma_px":0.72,"adc_bits":10,"visibility_km":30},
+ "thermal": {"nx":32,"ny":24,"hfov":55,"vfov":35,"yaw_deg":0,"down_deg":45,"hz":8,"netd_1Hz_K":0.1,"pattern_K":0.15,"extinction_per_km":0.13,"sky_K":270,"air_K":297},
+ "plume": {"x":100,"y":300,"sigma":55,"peak_K":0.12,"w_peak_mps":2,"tilt_x":0,"tilt_y":-0.60,"drift_x":0,"drift_y":-1.2,"p_hPa":900,"T_K":295,"step_m":5,"path_m":1100,"grid_stride":8}
+}
