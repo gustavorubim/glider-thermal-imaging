@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.log
+*.blend*
+cache/
+flow/
+data/
+scenes/
+rig/proxy_*
+rig/assembly*.png
