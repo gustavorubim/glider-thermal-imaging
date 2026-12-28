@@ -1,5 +1,7 @@
 # Glider thermal imaging · bench study 02
 
+[![CI](https://github.com/gustavorubim/glider-thermal-imaging/actions/workflows/verify.yml/badge.svg)](https://github.com/gustavorubim/glider-thermal-imaging/actions/workflows/verify.yml)
+
 **Decision: do not use this as a lift display.** A Lepton 3.5 is interesting for a controlled, fixed-background research experiment. A moving glider has no simultaneous view of the same undisturbed air. In the best-performing nominal IR-only moving scenario, 16.4% of simulated encounters triggered a detection within 75 m of the initial core. The result fell to 1.5% under one plausible but unmeasured drift scenario at that camera angle. No measurements on physical sensors or aircraft were made.
 
 ![Lepton comparison](results/LeptonStudy.png)
@@ -45,6 +47,8 @@ $env:BLENDER = 'C:\Program Files\Blender Foundation\Blender 4.3\blender.exe'
 ```
 
 On Linux use python3 -m venv .venv and .venv/bin/python instead. Default mode checks the saved tables. Full mode overwrites generated files, rebuilding the terrain, packed scene, optical and radiometric signals, trials, geometry, and plots. Allow several minutes, about 8 GB RAM and 2 GB disk. The .blend is generated from scene.py and terrain.py. The downloadable archive also includes a packed scene. Nonessential intermediates are reproducible. Floating-point order and dependency versions can change the last digits. See [METHODS.md](METHODS.md), [rig/BUILD.md](rig/BUILD.md) and [results](results).
+
+The lightweight CI check runs only `python verify.py` against published result tables; it does not rerun Blender, simulations, or physical experiments. See [contributing](CONTRIBUTING.md) and [licensing status](LICENSING.md).
 
 ## Bench concept
 
